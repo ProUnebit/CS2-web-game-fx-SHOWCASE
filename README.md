@@ -14,7 +14,7 @@ A curated directory of live web applications and interactive game mechanics cent
 | Links | Site | Demo Pic |
 | :--- | :--- | :--- |
 | [Link](https://tradeup2cs.com) | tradeup2cs.com | <img width="1910" height="956" alt="image" src="https://github.com/user-attachments/assets/1f4cbf37-dbdb-44cb-8891-1946c20bb04c" /> |
-| [Link](https://road2cs.com) | road2cs.com | <img width="1914" height="955" alt="image" src="https://github.com/user-attachments/assets/d90dcbbe-5b95-49a9-8ae7-2df3ac427375" /> |
+| [Link](https://road2cs.com) | road2cs.com | <img width="1914" height="956" alt="image" src="https://github.com/user-attachments/assets/983208a7-8519-4107-a48f-da42ce20978f" /> |
 | [Link](https://maps-cs2.com) | maps-cs2.com | <img width="1914" height="952" alt="image" src="https://github.com/user-attachments/assets/8704f86b-ad41-4c3a-89fd-0dfc4268e438" /> |
 | [Link](https://cs2cryo.com) | cs2cryo.com | <img width="1915" height="953" alt="image" src="https://github.com/user-attachments/assets/64472b8d-baca-449c-8b52-aaee650c5633" /> |
 | [Link](https://skins4csgo.com) | skins4csgo.com | <img width="1910" height="944" alt="image" src="https://github.com/user-attachments/assets/8b1c5cd4-ec68-4404-8cf6-39389c57302b" /> |
