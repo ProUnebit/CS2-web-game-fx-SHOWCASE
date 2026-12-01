@@ -11,7 +11,7 @@ A curated directory of live web applications and interactive game mechanics cent
 ### Deployed Projects
 
 
-| Links | Site | Demo Pic |
+| Link | Site | Screenshot |
 | :--- | :--- | :--- |
 | [Link](https://tradeup2cs.com) | tradeup2cs.com | <img width="1910" height="956" alt="image" src="https://github.com/user-attachments/assets/1f4cbf37-dbdb-44cb-8891-1946c20bb04c" /> |
 | [Link](https://road2cs.com) | road2cs.com | <img width="1914" height="956" alt="image" src="https://github.com/user-attachments/assets/983208a7-8519-4107-a48f-da42ce20978f" /> |
