@@ -18,9 +18,9 @@ A curated directory of live web applications and interactive game mechanics cent
 | [Link](https://maps-cs2.com) | maps-cs2.com |
 | [Link](https://cs2cryo.com) | cs2cryo.com |
 | [Link](https://skins4csgo.com) | skins4csgo.com |
+| [Link](https://cs2sets.com) | cs2sets.com |
 | [Link](https://case2battle.com) | case2battle.com |
 | [Link](https://cs2xray.com) | cs2xray.com |
-| [Link](https://cs2sets.com) | cs2sets.com |
 | [Link](https://upgrade-cs2.com) | upgrade-cs2.com |
 | [Link](https://case2conveyor.com) | case2conveyor.com |
 | [Link](https://cs2rush.com) | cs2rush.com |
